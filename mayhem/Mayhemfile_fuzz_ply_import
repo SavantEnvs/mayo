@@ -1,0 +1,10 @@
+project: savantenvs/mayo
+target: fuzz_ply_import
+
+cmds:
+  - cmd: /mayhem/fuzz_ply_import
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ply_import/testsuite

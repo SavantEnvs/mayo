@@ -1,0 +1,10 @@
+project: savantenvs/mayo
+target: fuzz_property_conversion
+
+cmds:
+  - cmd: /mayhem/fuzz_property_conversion
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_property_conversion/testsuite
